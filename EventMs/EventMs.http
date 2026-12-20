@@ -1,0 +1,6 @@
+@EventMs_HostAddress = http://localhost:5106
+
+GET {{EventMs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
